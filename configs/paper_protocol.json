@@ -1,0 +1,38 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "main_table_seed": 42,
+  "cnn": {
+    "epochs": 80,
+    "batch_size": 96,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "cosine_tmax": 80,
+    "clip_grad": 5,
+    "augmentation": false,
+    "training_parameters": 787650,
+    "folded_inference_parameters": 782914,
+    "effective_image_embedding": 128,
+    "zero_auxiliary_columns": 64
+  },
+  "sgf": {
+    "steps": 100,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "layers": 2,
+    "heads": 4,
+    "hidden": 128,
+    "dropout": 0.1,
+    "edges": "geom5 with two zero padding columns during training",
+    "epoch0_fallback": true
+  },
+  "selection": "minimum validation vector RMSE; first and every fifth epoch/step",
+  "split": "locked y 60/80 percentiles, margin40; supplied indices and retained-node map authoritative",
+  "normalization": "Image percentile and graph embedding statistics use spatial fit; embedding float64 z-score clip8; auxiliary columns zero; fixed structural-QC constants supplied separately.",
+  "version": "1.0.0"
+}
