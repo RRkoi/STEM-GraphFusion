@@ -1,0 +1,7 @@
+STEM-GraphFusion v1.0.0
+
+Copyright 2026 Xinru Lin
+
+The authors' original code is distributed under the Apache License, Version 2.0.
+
+The package uses separately installed third-party dependencies, which retain their respective licenses. See THIRD_PARTY.md and LICENSES/NOTICE.md. Raw data and external checkpoints are not covered by this project code license.
